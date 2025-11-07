@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Portfolio | Ravinder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="container">
+      <h1 class="logo">My Portfolio</h1>
+      <nav id="navbar">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Menu Icon -->
+      <div class="menu-icon" id="menu-icon">
+        &#9776;
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Hi, I'm <span>Ravinder</span></h2>
+      <p>A passionate Web Developer & Designer</p>
+      <button onclick="scrollToSection('contact')">Hire Me</button>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="profile.jpg" alt="Profile Picture">
+      <div class="about-text">
+        <p>
+          Hello! I'm a web developer with a strong passion for creating beautiful and functional websites.
+          I specialize in front-end development using HTML, CSS, and JavaScript.
+        </p>
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-container">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React.js</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">Python</div>
+      <div class="skill">MySQL</div>
+      <div class="skill">MongoDB</div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project-card one" onclick="openProject('https://sundownstudioclonepractice.netlify.app/')">
+        <img
+          src="https://static1.squarespace.com/static/5c46b04185ede1d429ca6f1c/t/5eba3862ac7a5337fcf1378d/1748654276348/"
+          alt="Project 1">
+        <h3>Sundown Clone</h3>
+        <p>Recreated the elegance of Sundown Studio — blending motion, minimalism, and interactivity for a seamless user
+          experience.</p>
+      </div>
+      <div class="project-card two" onclick="openProject('https://ochi-clone-practice.netlify.app//')">
+        <img src="https://mir-s3-cdn-cf.behance.net/user/276/d6cf91925253957.628fe2ddd3b7a.png" alt="Project 2">
+        <div class="project-down">
+          <h3>Ochi Clone</h3>
+          <p>Reimagined the Ochi experience — bold visuals, seamless motion, and immersive interactions.</p>
+        </div>
+      </div>
+      <div class="project-card two three" onclick="openProject('https://calculator-myclone.netlify.app/')">
+        <img src="c1.png" alt="Project 2">
+        <div class="project-down">
+          <h3>Calculator</h3>
+          <p>A clean and functional calculator built with HTML, CSS, and JavaScript</p>
+        </div>
+      </div>
+      <div class="project-card two three" onclick="openProject('https://myymusicplayer.netlify.app/')">
+        <img src="musicp.jpg" alt="Project 2">
+        <div class="project-down">
+          <h3>Music Player</h3>
+          <p>
+            Designed and developed a stylish Music Player that brings rhythm to the web — clean design, smooth
+            animations, and dynamic controls.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
